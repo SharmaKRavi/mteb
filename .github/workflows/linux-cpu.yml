@@ -1,4 +1,4 @@
-name: Tecnod8 Linux CPU FP32 smoke
+name: Tecnod8 Linux CPU NumPy smoke
 on:
   push:
     branches: [tecnod8-linux-blas-check]
@@ -28,7 +28,7 @@ jobs:
           python-version: '3.12'
       - name: Verify the release candidate
         run: |
-          echo 'f4fbd4d229555d221c5c4b3e068c0aadae8220c8392a092554d42a9f9e897634  tecnod8_embed-0.1.1-1-cp312-cp312-manylinux_2_35_x86_64.whl' | sha256sum -c -
+          echo '8cbd82e27f687e8329ca8b5d84c0c8e27619bf48fa1879d0621ab7564af0782b  tecnod8_embed-0.1.1-2-cp312-cp312-manylinux_2_35_x86_64.whl' | sha256sum -c -
           echo '34a0ddd46b69adc8a393debdcdd275c0a10f5b1238e33f4cfc93fa413503aa80  tecnod8.py' | sha256sum -c -
           uname -m
           ldd --version
